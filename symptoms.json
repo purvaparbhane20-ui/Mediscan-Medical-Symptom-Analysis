@@ -1,0 +1,28 @@
+{
+    "Common Cold": [
+        "sneezing",
+        "runny nose",
+        "sore throat"
+    ],
+    "Flu": [
+        "fever",
+        "body pain",
+        "cough",
+        "fatigue"
+    ],
+    "Migraine": [
+        "headache",
+        "nausea",
+        "sensitivity to light"
+    ],
+    "Allergy": [
+        "sneezing",
+        "itchy eyes",
+        "runny nose"
+    ],
+    "Food Poisoning": [
+        "vomiting",
+        "stomach pain",
+        "diarrhea"
+    ]
+}
